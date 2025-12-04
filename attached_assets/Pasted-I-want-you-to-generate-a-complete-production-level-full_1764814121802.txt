@@ -1,0 +1,212 @@
+I want you to generate a complete, production-level full-stack application including:
+Frontend (React.js), Backend (Node.js + TypeScript), Database (PostgreSQL),
+and Selenium automation test scripts in JAVA (Eclipse runnable). After generating all code,
+you MUST provide a single downloadable ZIP file containing the entire project folder.
+
+=================================================================
+                    FULL-STACK APP REQUIREMENTS
+=================================================================
+
+1. GENERAL DESCRIPTION
+Create a web application similar in visual layout and form structure to:
+https://www.croptracker.com/resources/apps-for-farmers.html
+
+The application must include:
+✔ Login page
+✔ Signup page
+✔ Dashboard page
+✔ A multi-section, multi-field Form page with:
+    - Text inputs
+    - Number inputs
+    - Dropdown menus
+    - Date inputs
+    - Checkboxes
+    - Radio buttons
+    - File/document uploads
+    - Textarea fields
+    - Multi-select fields
+
+=================================================================
+                      TECHNOLOGIES
+=================================================================
+Frontend: React.js (Vite or CRA)
+Backend: Node.js + Express + TypeScript
+Database: PostgreSQL
+ORM: Prisma (preferred) or Sequelize
+Automation Testing: Selenium WebDriver in JAVA
+Java Build Tool: Maven
+IDE Compatibility: Eclipse (runnable directly)
+
+=================================================================
+                    FRONTEND REQUIREMENTS
+=================================================================
+Use React with routing (React Router).
+
+Required pages:
+- /login
+- /signup
+- /dashboard
+- /form
+
+Create reusable components:
+- InputText
+- InputNumber
+- SelectDropdown
+- Checkbox
+- Radiobutton
+- FileUpload
+- Textarea
+- MultiSelect
+- Navbar
+- ProtectedRoute
+
+Frontend must:
+- Communicate with backend via Axios
+- Implement client-side validation
+- Display error and success states
+- Support JWT-based protected routing
+
+=================================================================
+                    BACKEND REQUIREMENTS
+=================================================================
+Backend: Node.js + TypeScript + Express
+
+API Endpoints:
+POST /auth/signup
+POST /auth/login
+GET /form/data
+POST /form/submit
+POST /upload/document
+
+Backend Features:
+- JWT authentication
+- Zod or Joi request validation
+- Multer for file uploads
+- Central error-handling middleware
+- Logger middleware
+- Static "uploads" directory
+- Prisma ORM implementation
+
+=================================================================
+                    DATABASE REQUIREMENTS
+=================================================================
+Create PostgreSQL tables:
+
+users:
+- id (PK)
+- name
+- email
+- password_hash
+
+form_entries:
+- id (PK)
+- user_id (FK)
+- json_data (JSON)
+- created_at (timestamp)
+
+uploaded_files:
+- id
+- user_id (FK)
+- file_path
+- uploaded_at
+
+Provide:
+✔ Prisma schema  
+✔ Migration command instructions  
+
+=================================================================
+                    FOLDER STRUCTURE
+=================================================================
+
+backend/
+  src/
+    config/
+    controllers/
+    middleware/
+    routes/
+    models/
+    services/
+    utils/
+    uploads/
+  package.json
+  tsconfig.json
+  prisma/
+
+frontend/
+  src/
+    components/
+    pages/
+    hooks/
+    services/
+    assets/
+  package.json
+  vite.config.js
+
+tests/
+  selenium-java/
+    src/
+      test/
+        java/
+          login/
+          signup/
+          form/
+    pom.xml
+    README.md
+
+README.md (root level)
+docker-compose.yml
+
+=================================================================
+           SELENIUM JAVA AUTOMATION REQUIREMENTS
+=================================================================
+Create Selenium WebDriver tests in JAVA (Maven project):
+
+Test Cases:
+1. Login page test
+2. Signup page test
+3. Multi-field form fill test
+4. File upload test
+5. Form submission + success message verification
+
+Provide:
+- Complete Java folder structure compatible with Eclipse
+- POM.xml with Selenium + WebDriverManager dependencies
+- Instructions to:
+    • Install Java
+    • Import Maven project into Eclipse
+    • Run tests in Eclipse (Run As → JUnit Test)
+    • Configure ChromeDriver automatically
+
+=================================================================
+                        README REQUIREMENTS
+=================================================================
+Root README must explain:
+✔ Project overview  
+✔ Tech stack  
+✔ Folder structure  
+✔ Environment variables setup  
+✔ How to install dependencies  
+✔ How to start PostgreSQL (via Docker Compose)  
+✔ How to run the backend  
+✔ How to run the frontend  
+✔ How to run Selenium tests in Eclipse  
+✔ API documentation  
+✔ Deployment instructions  
+
+=================================================================
+                       FINAL OUTPUT
+=================================================================
+Provide:
+1. Complete folder structure
+2. Complete frontend React code
+3. Complete backend TypeScript code
+4. PostgreSQL schema + migration commands
+5. Selenium Java automation project (Eclipse-compatible)
+6. Full README.md
+7. Example API request/response JSON
+8. Instructions for running in Replit or locally
+9. **Finally, generate a downloadable .zip file containing the entire project source code.**
+
+=================================================================
+Generate the entire application as a single consolidated response.
+=================================================================
