@@ -8,6 +8,7 @@ import Login from "@/pages/auth/Login";
 import Signup from "@/pages/auth/Signup";
 import Dashboard from "@/pages/Dashboard";
 import FormPage from "@/pages/FormPage";
+import Documentation from "@/pages/Documentation";
 import { ProtectedRoute } from "@/components/Layout";
 
 function Router() {
@@ -22,6 +23,9 @@ function Router() {
       </Route>
       <Route path="/form">
         {() => <ProtectedRoute component={FormPage} />}
+      </Route>
+      <Route path="/docs">
+        {() => <ProtectedRoute component={Documentation} />}
       </Route>
 
       {/* Default Redirect */}

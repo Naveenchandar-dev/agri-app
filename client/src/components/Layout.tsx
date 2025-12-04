@@ -12,6 +12,7 @@ export function Navbar() {
   const navItems = [
     { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
     { href: "/form", label: "Field Reports", icon: FileText },
+    { href: "/docs", label: "Documentation", icon: Menu },
   ];
 
   return (
